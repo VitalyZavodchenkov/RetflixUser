@@ -1,0 +1,5 @@
+CREATE TABLE Roles
+(
+    name TEXT,
+    ID   SERIAL PRIMARY KEY
+);

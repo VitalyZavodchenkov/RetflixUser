@@ -1,0 +1,19 @@
+databaseChangeLog:
+  - changeSet:
+      id: createrolestable
+      author: vitalyzavodchenkov
+      changes:
+        - sqlFile:
+            path: db/changelog/createrolestable.sql
+  - changeSet:
+      id: createuserstable
+      author: vitalyzavodchenkov
+      changes:
+        - sqlFile:
+            path: db/changelog/createuserstable.sql
+  - changeSet:
+      id: createusersrolestable
+      author: vitalyzavodchenkov
+      changes:
+        - sqlFile:
+            path: db/changelog/createusersrolestable.sql
